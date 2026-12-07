@@ -1,5 +1,5 @@
 pycups
-opencv-contrib-python-headless==5.0.0.93
+opencv-contrib-python-headless==5.1.0.95
 Pillow
 fastapi
 uvicorn
